@@ -53,11 +53,14 @@ ul li {
     margin-left: 19px;
     list-style: disc;
 }
+ul li::marker {
+  color: var(--text-primary);
+}
 img {
     border-radius: 28px;
     margin-bottom: 20px;
 }
-hr {
+.divider {
     border: 1px solid var(--border-primary);
     margin: 40px 0;
 }
